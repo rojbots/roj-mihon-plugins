@@ -1,0 +1,122 @@
+{
+  "id": "com.roj.plugin.pinkblossom",
+  "name": "Pink Blossom",
+  "version": "1.0.0",
+  "versionCode": 100,
+  "author": "ROJ Studio",
+  "description": "هوية بصرية أنثوية راقية وهادئة مستوحاة من أزهار الكرز — ألوان باستيل وردية وكريمية للوضع الفاتح ووردي ليلي أنيق للوضع الداكن مع حواف ناعمة ولمسات بتلات زهرية رقيقة.",
+  "category": "THEME",
+  "type": "INTERNAL_PACKAGE",
+  "minHostVersionCode": 1000,
+  "iconEmoji": "🌸",
+  "capabilities": [
+    "THEME_ENGINE",
+    "BOTANICAL_OVERLAY",
+    "SETTINGS_SECTION",
+    "UI_SLOTS"
+  ],
+  "requiresRestart": false,
+  "settingsSchema": [
+    {
+      "key": "petal_intensity",
+      "label": "كثافة لمسات البتلات الزهرية",
+      "type": "CHOICE",
+      "default": "subtle",
+      "options": [
+        "off:بدون بتلات",
+        "subtle:رقيقة وخفيفة (افتراضي)",
+        "medium:متوسطة"
+      ]
+    },
+    {
+      "key": "soft_corners",
+      "label": "حواف ناعمة إضافية للبطاقات والأزرار",
+      "type": "BOOLEAN",
+      "default": true
+    },
+    {
+      "key": "ambient_gradient",
+      "label": "تدرج خلفي وردي كريمي ناعم",
+      "type": "BOOLEAN",
+      "default": true
+    }
+  ],
+  "uiContributions": [
+    {
+      "slot": "SETTINGS_MAIN",
+      "id": "pink_blossom_quick_tune",
+      "title": "تخصيص مظهر Pink Blossom",
+      "subtitle": "تعديل لمسات أزهار الكرز والحواف الناعمة والتدرجات",
+      "action": "OPEN_PLUGIN_SETTINGS",
+      "order": 10
+    }
+  ],
+  "themeSpec": {
+    "styleId": "pink_blossom",
+    "cornerRadiusDp": 18,
+    "cardElevationDp": 2,
+    "fontScale": 1.02,
+    "botanicalAccent": "CHERRY_BLOSSOM",
+    "petalColorHex": "#F48FB1",
+    "petalAlphaLight": 0.14,
+    "petalAlphaDark": 0.12,
+    "light": {
+      "primary": "#C94A7C",
+      "onPrimary": "#FFFFFF",
+      "primaryContainer": "#FFE0EC",
+      "onPrimaryContainer": "#4A0E28",
+      "secondary": "#9E4770",
+      "onSecondary": "#FFFFFF",
+      "secondaryContainer": "#FBD9E6",
+      "onSecondaryContainer": "#3D1126",
+      "tertiary": "#B55D7A",
+      "onTertiary": "#FFFFFF",
+      "tertiaryContainer": "#FFE4EE",
+      "onTertiaryContainer": "#421426",
+      "background": "#FFFDFB",
+      "onBackground": "#2C1B22",
+      "surface": "#FFF9FA",
+      "onSurface": "#2C1B22",
+      "surfaceVariant": "#FCEBF1",
+      "onSurfaceVariant": "#634652",
+      "surfaceContainerLowest": "#FFFFFF",
+      "surfaceContainerLow": "#FFF4F7",
+      "surfaceContainer": "#FCEBF1",
+      "surfaceContainerHigh": "#F8DFEA",
+      "surfaceContainerHighest": "#F3D3E1",
+      "outline": "#D7A9BC",
+      "outlineVariant": "#EED2DE",
+      "gradientTop": "#FFF4F8",
+      "gradientBottom": "#FFFDFB"
+    },
+    "dark": {
+      "primary": "#F48FB1",
+      "onPrimary": "#4A0E28",
+      "primaryContainer": "#6D2345",
+      "onPrimaryContainer": "#FFD9E6",
+      "secondary": "#E5A4BC",
+      "onSecondary": "#42162A",
+      "secondaryContainer": "#59263D",
+      "onSecondaryContainer": "#FFD8E7",
+      "tertiary": "#F0A6C0",
+      "onTertiary": "#461529",
+      "tertiaryContainer": "#61253D",
+      "onTertiaryContainer": "#FFE0EC",
+      "background": "#181014",
+      "onBackground": "#F7E9EE",
+      "surface": "#1E1419",
+      "onSurface": "#F7E9EE",
+      "surfaceVariant": "#33222B",
+      "onSurfaceVariant": "#D6BAC6",
+      "surfaceContainerLowest": "#140D11",
+      "surfaceContainerLow": "#21161C",
+      "surfaceContainer": "#281B22",
+      "surfaceContainerHigh": "#32222B",
+      "surfaceContainerHighest": "#3D2A34",
+      "outline": "#8C6576",
+      "outlineVariant": "#4E3642",
+      "gradientTop": "#24161E",
+      "gradientBottom": "#181014"
+    }
+  }
+}
