@@ -1,0 +1,107 @@
+{
+  "id": "com.roj.plugin.warmpaper",
+  "name": "Warm Paper Ink",
+  "version": "1.0.0",
+  "versionCode": 100,
+  "author": "ROJ Studio",
+  "description": "مظهر ورق المانغا الدافئ — خلفية ورقية مريحة للعين مع حبر فحمي ناعم لتقليل إجهاد العين أثناء القراءة الطويلة ليلاً ونهاراً.",
+  "category": "THEME",
+  "type": "INTERNAL_PACKAGE",
+  "minHostVersionCode": 1000,
+  "iconEmoji": "📜",
+  "capabilities": [
+    "THEME_ENGINE",
+    "SETTINGS_SECTION",
+    "UI_SLOTS"
+  ],
+  "requiresRestart": false,
+  "settingsSchema": [
+    {
+      "key": "soft_corners",
+      "label": "حواف ناعمة للبطاقات والأزرار",
+      "type": "BOOLEAN",
+      "default": true
+    },
+    {
+      "key": "ambient_gradient",
+      "label": "تدرج ورقي دافئ للخلفية",
+      "type": "BOOLEAN",
+      "default": true
+    }
+  ],
+  "uiContributions": [
+    {
+      "slot": "SETTINGS_MAIN",
+      "id": "warm_paper_tune",
+      "title": "تخصيص مظهر Warm Paper Ink",
+      "subtitle": "تعديل الحواف الناعمة والتدرج الورقي",
+      "action": "OPEN_PLUGIN_SETTINGS",
+      "order": 12
+    }
+  ],
+  "themeSpec": {
+    "styleId": "warm_paper_ink",
+    "cornerRadiusDp": 16,
+    "cardElevationDp": 1,
+    "fontScale": 1.0,
+    "botanicalAccent": "NONE",
+    "light": {
+      "primary": "#6B4E3D",
+      "onPrimary": "#FFFDF8",
+      "primaryContainer": "#F0DFC8",
+      "onPrimaryContainer": "#2B190E",
+      "secondary": "#7D614D",
+      "onSecondary": "#FFFDF8",
+      "secondaryContainer": "#EFE2D2",
+      "onSecondaryContainer": "#2F2016",
+      "tertiary": "#5A6B57",
+      "onTertiary": "#FFFFFF",
+      "tertiaryContainer": "#DCE7D8",
+      "onTertiaryContainer": "#192417",
+      "background": "#FAF4E8",
+      "onBackground": "#241E19",
+      "surface": "#F7F0E2",
+      "onSurface": "#241E19",
+      "surfaceVariant": "#EBE1CE",
+      "onSurfaceVariant": "#554B40",
+      "surfaceContainerLowest": "#FFFDF8",
+      "surfaceContainerLow": "#F4ECDC",
+      "surfaceContainer": "#EFE5D2",
+      "surfaceContainerHigh": "#E8DCC6",
+      "surfaceContainerHighest": "#E1D3BA",
+      "outline": "#9A8B77",
+      "outlineVariant": "#D5C7B2",
+      "gradientTop": "#FBF6EC",
+      "gradientBottom": "#F2E9D8"
+    },
+    "dark": {
+      "primary": "#DEC2A2",
+      "onPrimary": "#382414",
+      "primaryContainer": "#543B27",
+      "onPrimaryContainer": "#F8E5CE",
+      "secondary": "#D2BC9F",
+      "onSecondary": "#332619",
+      "secondaryContainer": "#4B3B2B",
+      "onSecondaryContainer": "#EFE0CC",
+      "tertiary": "#B7CCB3",
+      "onTertiary": "#233321",
+      "tertiaryContainer": "#3A4B37",
+      "onTertiaryContainer": "#D3E7CF",
+      "background": "#1B1713",
+      "onBackground": "#EDE5D8",
+      "surface": "#211C17",
+      "onSurface": "#EDE5D8",
+      "surfaceVariant": "#362E26",
+      "onSurfaceVariant": "#CCC0B0",
+      "surfaceContainerLowest": "#16120F",
+      "surfaceContainerLow": "#241F1A",
+      "surfaceContainer": "#2A241E",
+      "surfaceContainerHigh": "#342D25",
+      "surfaceContainerHighest": "#3F372E",
+      "outline": "#8C7F6F",
+      "outlineVariant": "#4A4036",
+      "gradientTop": "#231D17",
+      "gradientBottom": "#181410"
+    }
+  }
+}

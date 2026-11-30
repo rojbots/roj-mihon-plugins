@@ -1,0 +1,29 @@
+{
+  "id": "com.roj.plugin.glossaryhub",
+  "name": "استوديو المسارد الجاهزة (ROJ Glossary Hub)",
+  "version": "1.0.0",
+  "versionCode": 100,
+  "author": "ROJ Studio",
+  "description": "حزم مسارد جاهزة ومصنّفة (موريم وفنون قتالية، إيسيكاي وفانتازيا، رومانسي، كبار) مع دمج فوري بضغطة زر داخل مسرد مترجم ROJ.",
+  "category": "TRANSLATION",
+  "type": "INTERNAL_PACKAGE",
+  "minHostVersionCode": 1010,
+  "iconEmoji": "📚",
+  "capabilities": [
+    "CUSTOM_PAGE",
+    "TRANSLATION_HOOK",
+    "UI_SLOTS"
+  ],
+  "requiresRestart": false,
+  "moduleId": "glossary_hub",
+  "uiContributions": [
+    {
+      "slot": "SETTINGS_MAIN",
+      "id": "roj_glossary_hub_open",
+      "title": "استوديو المسارد الجاهزة (Glossary Hub)",
+      "subtitle": "استيراد حزم مسارد جاهزة بضغطة زر إلى مترجم ROJ",
+      "action": "OPEN_PLUGIN_MODULE",
+      "order": 22
+    }
+  ]
+}

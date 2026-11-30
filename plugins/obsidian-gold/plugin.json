@@ -1,0 +1,107 @@
+{
+  "id": "com.roj.plugin.obsidiangold",
+  "name": "Obsidian Gold",
+  "version": "1.0.0",
+  "versionCode": 100,
+  "author": "ROJ Studio",
+  "description": "مظهر فخامة ليلية — أسود أوبسيديان عميق مع لمسات ذهبية راقية وتباين مريح للغاية لشاشات OLED.",
+  "category": "THEME",
+  "type": "INTERNAL_PACKAGE",
+  "minHostVersionCode": 1000,
+  "iconEmoji": "✨",
+  "capabilities": [
+    "THEME_ENGINE",
+    "SETTINGS_SECTION",
+    "UI_SLOTS"
+  ],
+  "requiresRestart": false,
+  "settingsSchema": [
+    {
+      "key": "soft_corners",
+      "label": "حواف مصقولة ناعمة للبطاقات",
+      "type": "BOOLEAN",
+      "default": true
+    },
+    {
+      "key": "ambient_gradient",
+      "label": "تدرج أوبسيديان خفيف للخلفية",
+      "type": "BOOLEAN",
+      "default": true
+    }
+  ],
+  "uiContributions": [
+    {
+      "slot": "SETTINGS_MAIN",
+      "id": "obsidian_gold_tune",
+      "title": "تخصيص مظهر Obsidian Gold",
+      "subtitle": "تعديل الحواف والتدرج الذهبي الليلي",
+      "action": "OPEN_PLUGIN_SETTINGS",
+      "order": 13
+    }
+  ],
+  "themeSpec": {
+    "styleId": "obsidian_gold",
+    "cornerRadiusDp": 16,
+    "cardElevationDp": 2,
+    "fontScale": 1.0,
+    "botanicalAccent": "NONE",
+    "light": {
+      "primary": "#9A7422",
+      "onPrimary": "#FFFFFF",
+      "primaryContainer": "#F9E7BE",
+      "onPrimaryContainer": "#312200",
+      "secondary": "#6E5D3B",
+      "onSecondary": "#FFFFFF",
+      "secondaryContainer": "#F2E2C2",
+      "onSecondaryContainer": "#261D0A",
+      "tertiary": "#52634F",
+      "onTertiary": "#FFFFFF",
+      "tertiaryContainer": "#D5E8CF",
+      "onTertiaryContainer": "#101F0F",
+      "background": "#FDFBF6",
+      "onBackground": "#1D1B16",
+      "surface": "#FAF7F0",
+      "onSurface": "#1D1B16",
+      "surfaceVariant": "#ECE5D6",
+      "onSurfaceVariant": "#4E4739",
+      "surfaceContainerLowest": "#FFFFFF",
+      "surfaceContainerLow": "#F6F2E8",
+      "surfaceContainer": "#EFE9DC",
+      "surfaceContainerHigh": "#E8E1D2",
+      "surfaceContainerHighest": "#E0D8C7",
+      "outline": "#837965",
+      "outlineVariant": "#D2C8B4",
+      "gradientTop": "#FFFDF8",
+      "gradientBottom": "#F4EFE2"
+    },
+    "dark": {
+      "primary": "#E5C168",
+      "onPrimary": "#2E2100",
+      "primaryContainer": "#4C3700",
+      "onPrimaryContainer": "#FFE7AE",
+      "secondary": "#D2C19C",
+      "onSecondary": "#332912",
+      "secondaryContainer": "#4B3F24",
+      "onSecondaryContainer": "#EFE0BA",
+      "tertiary": "#B6CCA8",
+      "onTertiary": "#22341B",
+      "tertiaryContainer": "#384B2F",
+      "onTertiaryContainer": "#D2E9C3",
+      "background": "#0E0D0B",
+      "onBackground": "#F2ECE0",
+      "surface": "#141210",
+      "onSurface": "#F2ECE0",
+      "surfaceVariant": "#2A251D",
+      "onSurfaceVariant": "#D1C6B2",
+      "surfaceContainerLowest": "#090807",
+      "surfaceContainerLow": "#171511",
+      "surfaceContainer": "#1D1A15",
+      "surfaceContainerHigh": "#26221B",
+      "surfaceContainerHighest": "#312C23",
+      "outline": "#7E7460",
+      "outlineVariant": "#3E372B",
+      "gradientTop": "#17140E",
+      "gradientBottom": "#0C0B09"
+    }
+  }
+}

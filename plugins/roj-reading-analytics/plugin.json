@@ -1,0 +1,28 @@
+{
+  "id": "com.roj.plugin.analytics",
+  "name": "أهداف وإحصائيات القراءة (ROJ Analytics)",
+  "version": "1.0.0",
+  "versionCode": 100,
+  "author": "ROJ Studio",
+  "description": "تتبع أهدافك اليومية والأسبوعية للقراءة، وسلسلة الأيام المتتالية (Streak)، وسجل جلسات القراءة بتصميم بصري واضح.",
+  "category": "READER",
+  "type": "INTERNAL_PACKAGE",
+  "minHostVersionCode": 1010,
+  "iconEmoji": "📊",
+  "capabilities": [
+    "CUSTOM_PAGE",
+    "UI_SLOTS"
+  ],
+  "requiresRestart": false,
+  "moduleId": "reading_analytics",
+  "uiContributions": [
+    {
+      "slot": "SETTINGS_MAIN",
+      "id": "roj_analytics_open",
+      "title": "أهداف وإحصائيات القراءة (ROJ Analytics)",
+      "subtitle": "هدف القراءة اليومي وسلسلة الأيام وتتبع التقدم",
+      "action": "OPEN_PLUGIN_MODULE",
+      "order": 24
+    }
+  ]
+}
