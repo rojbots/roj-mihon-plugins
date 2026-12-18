@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What's New — ROJ with Mihon</title>
+<style>
+:root { --bg:#0b0f13; --card:#121820; --border:#1f2a37; --ink:#f3f6fa; --muted:#9aa8b8; --accent:#2dd4bf; --accent2:#38bdf8; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+.wrap { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
+header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; padding-bottom:24px; border-bottom:1px solid var(--border); margin-bottom:32px; }
+.brand { font-size:1.35rem; font-weight:800; letter-spacing:-0.02em; color:var(--ink); text-decoration:none; }
+.brand span { color:var(--accent); }
+nav { display:flex; flex-wrap:wrap; gap:14px; }
+nav a { color:var(--muted); text-decoration:none; font-size:0.95rem; font-weight:500; padding:6px 10px; border-radius:8px; transition:0.15s; }
+nav a:hover, nav a.active { color:var(--ink); background:var(--card); }
+h1 { font-size:2rem; line-height:1.2; margin-bottom:14px; letter-spacing:-0.02em; }
+h2 { font-size:1.25rem; margin:28px 0 10px; color:var(--accent); }
+p { color:var(--muted); margin-bottom:14px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 22px; margin:16px 0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0; }
+.btn { display:inline-block; background:var(--accent); color:#041311; font-weight:700; text-decoration:none; padding:10px 18px; border-radius:10px; margin-right:10px; margin-top:8px; }
+.btn.outline { background:transparent; color:var(--ink); border:1px solid var(--border); }
+ul { padding-left:20px; color:var(--muted); }
+li { margin:7px 0; }
+footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:#6b7a8c; font-size:0.88rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html"><span>ROJ</span> with Mihon</a>
+    <nav><a href="index.html" class="">Overview</a><a href="help.html" class="">Help</a><a href="changelog.html" class="active">What's New</a><a href="support.html" class="">Support</a><a href="privacy.html" class="">Privacy</a></nav>
+  </header>
+  
+      <h1>What's New</h1>
+      <div class="card">
+        <h2>v13.0.0</h2>
+        <ul>
+          <li>Redesigned Multi-Source Merge: restored the 100% native Mihon chapter list with an instant Source Switcher, color-coded multi-source header (green highest, blue mid, red lowest), Add New Source action, and synchronized multi-source pull-to-refresh.</li>
+          <li>Added optional Auto-Refresh Chapters on Open so titles check for latest chapters automatically when entered.</li>
+          <li>Rebuilt the ROJ Smart Studio into a clean, wide, non-wrapping layout with custom icons and zero emojis.</li>
+          <li>Added per-source Saved Filter Presets (Save + Saved dropdown) directly inside the Source Filter sheet.</li>
+          <li>Updated Help, About, Support, Privacy, and app branding to ROJ with Mihon.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>v12.0.2</h2>
+        <ul>
+          <li>Viewport-scoped live Likes and Pages cover metadata with scroll cancellation, polite per-source pacing, automatic backoff/retry, and session-only RAM freshness.</li>
+          <li>Replaced legacy emoji indicators with crisp native vector icons across covers and dialogs.</li>
+        </ul>
+      </div>
+    
+  <footer>
+    Created and maintained by ROJ &middot; Built upon open-source foundations including Mihon and community extensions.
+  </footer>
+</div>
+</body>
+</html>

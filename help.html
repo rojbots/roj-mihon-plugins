@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Help & Guide — ROJ with Mihon</title>
+<style>
+:root { --bg:#0b0f13; --card:#121820; --border:#1f2a37; --ink:#f3f6fa; --muted:#9aa8b8; --accent:#2dd4bf; --accent2:#38bdf8; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+.wrap { max-width:860px; margin:0 auto; padding:32px 20px 64px; }
+header { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; padding-bottom:24px; border-bottom:1px solid var(--border); margin-bottom:32px; }
+.brand { font-size:1.35rem; font-weight:800; letter-spacing:-0.02em; color:var(--ink); text-decoration:none; }
+.brand span { color:var(--accent); }
+nav { display:flex; flex-wrap:wrap; gap:14px; }
+nav a { color:var(--muted); text-decoration:none; font-size:0.95rem; font-weight:500; padding:6px 10px; border-radius:8px; transition:0.15s; }
+nav a:hover, nav a.active { color:var(--ink); background:var(--card); }
+h1 { font-size:2rem; line-height:1.2; margin-bottom:14px; letter-spacing:-0.02em; }
+h2 { font-size:1.25rem; margin:28px 0 10px; color:var(--accent); }
+p { color:var(--muted); margin-bottom:14px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 22px; margin:16px 0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin:18px 0; }
+.btn { display:inline-block; background:var(--accent); color:#041311; font-weight:700; text-decoration:none; padding:10px 18px; border-radius:10px; margin-right:10px; margin-top:8px; }
+.btn.outline { background:transparent; color:var(--ink); border:1px solid var(--border); }
+ul { padding-left:20px; color:var(--muted); }
+li { margin:7px 0; }
+footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:#6b7a8c; font-size:0.88rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="index.html"><span>ROJ</span> with Mihon</a>
+    <nav><a href="index.html" class="">Overview</a><a href="help.html" class="active">Help</a><a href="changelog.html" class="">What's New</a><a href="support.html" class="">Support</a><a href="privacy.html" class="">Privacy</a></nav>
+  </header>
+  
+      <h1>Help &amp; User Guide</h1>
+      <p>Quick reference for the features available in ROJ with Mihon.</p>
+      <div class="card">
+        <h2>Multi-Source Linking &amp; Switching</h2>
+        <ul>
+          <li>Open any title and tap the source name in the header (or the Source Switcher pill) to view linked sources and their chapter counts.</li>
+          <li>Sources are color-coded automatically: green for the highest chapter count, blue for mid-range counts, and coral-red for the lowest.</li>
+          <li>Pull down to refresh once to update chapters across all linked sources simultaneously.</li>
+          <li>Enable <strong>Auto-refresh chapters on open</strong> inside ROJ Studio to check for new chapters automatically whenever you enter a title.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Saved Filter Presets</h2>
+        <ul>
+          <li>Open the Filter sheet on any source, configure your tags, categories, pages, and sort options, then tap <strong>Save</strong> and give the preset a name.</li>
+          <li>Open the <strong>Saved</strong> dropdown in the filter bar anytime to apply or remove your saved presets for that source.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Smart Categories &amp; Cover Badges</h2>
+        <ul>
+          <li>Open the ROJ Studio from Category Settings to map sources to default categories (quick-tap Heart to auto-save, long-press Heart to pick manually).</li>
+          <li>Configure decimal reading progress %, live Likes, and page-count badges on Browse and Library covers.</li>
+        </ul>
+      </div>
+    
+  <footer>
+    Created and maintained by ROJ &middot; Built upon open-source foundations including Mihon and community extensions.
+  </footer>
+</div>
+</body>
+</html>
