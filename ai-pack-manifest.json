@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "packVersion": "1.0.0",
+  "packVersionCode": 100,
+  "minHostVersionCode": 1500,
+  "updatedAt": "2026-12-23T17:00:00Z",
+  "changelog": "ROJ Neural Studio Pack v1.0.0: LaMa FP32 Inpainter (512px) + Comic Text & Bubble Detector + PaddleOCR v4 English Recognizer.",
+  "inpainterSpec": {
+    "modelFileName": "lama_fp32.onnx",
+    "engine": "onnx",
+    "inputSize": 512,
+    "imageInputName": "image",
+    "maskInputName": "mask",
+    "outputName": "output",
+    "inputNormalization": "ZERO_ONE",
+    "outputScale": "ZERO_255",
+    "invertMask": false,
+    "maskThreshold": 0.5,
+    "blendFeatherPx": 0
+  },
+  "files": [
+    {
+      "role": "inpainter",
+      "fileName": "lama_fp32.onnx",
+      "url": "https://huggingface.co/Carve/LaMa-ONNX/resolve/main/lama_fp32.onnx",
+      "sizeBytes": 208060000,
+      "sha256": "",
+      "required": true,
+      "label": "LaMa FP32 Neural Inpainter"
+    },
+    {
+      "role": "detector",
+      "fileName": "comictextdetector.onnx",
+      "url": "https://github.com/zyddnys/manga-image-translator/releases/download/beta-0.3/comictextdetector.pt.onnx",
+      "sizeBytes": 94700000,
+      "sha256": "",
+      "required": true,
+      "label": "Comic Text & Bubble Detector"
+    },
+    {
+      "role": "ocr_rec",
+      "fileName": "paddle_en_rec.onnx",
+      "url": "https://huggingface.co/monkt/paddleocr-onnx/resolve/main/languages/english/rec.onnx",
+      "sizeBytes": 7860000,
+      "sha256": "",
+      "required": true,
+      "label": "PaddleOCR v4 Recognizer"
+    },
+    {
+      "role": "ocr_dict",
+      "fileName": "paddle_en_dict.txt",
+      "url": "https://huggingface.co/monkt/paddleocr-onnx/resolve/main/languages/english/dict.txt",
+      "sizeBytes": 1024,
+      "sha256": "",
+      "required": true,
+      "label": "PaddleOCR Dictionary"
+    }
+  ]
+}
